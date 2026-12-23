@@ -1,0 +1,4 @@
+*.csv
+*.txt
+*.tsv
+.DS_Store
